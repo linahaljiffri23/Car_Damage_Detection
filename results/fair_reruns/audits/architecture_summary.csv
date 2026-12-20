@@ -1,0 +1,5 @@
+Model,Parameters,Top_Level_Layers,CBAM_Modules,DSConv_Converted_Modules,Detection_Head_Type
+M0,3012018,23,0,0,Detect
+M1,3077908,24,1,0,Detect
+M2,1740991,24,1,27,Detect
+ABLATION_DS_ONLY,1675101,23,0,27,Detect

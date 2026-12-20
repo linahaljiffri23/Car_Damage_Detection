@@ -1,0 +1,91 @@
+Image,Error_Type,Class,Confidence
+000012.jpg,False Negative,tire flat,
+000015.jpg,False Positive,scratch,0.5245265960693359
+000023.jpg,False Negative,scratch,
+000033.jpg,False Negative,dent,
+000033.jpg,False Positive,scratch,0.31358572840690613
+000040.jpg,False Negative,lamp broken,
+000042.jpg,False Negative,dent,
+000042.jpg,False Negative,scratch,
+000042.jpg,False Negative,scratch,
+000042.jpg,False Negative,scratch,
+000042.jpg,False Negative,scratch,
+000042.jpg,False Negative,scratch,
+000042.jpg,False Negative,crack,
+000042.jpg,False Negative,crack,
+000042.jpg,False Negative,lamp broken,
+000042.jpg,False Positive,dent,0.5214071869850159
+000042.jpg,False Positive,dent,0.4753921329975128
+000042.jpg,False Positive,dent,0.44508105516433716
+000042.jpg,False Positive,dent,0.4348090887069702
+000042.jpg,False Positive,dent,0.2769106328487396
+000044.jpg,False Negative,scratch,
+000044.jpg,False Negative,crack,
+000044.jpg,False Negative,crack,
+000082.jpg,False Negative,lamp broken,
+000088.jpg,False Negative,crack,
+000128.jpg,False Negative,dent,
+000128.jpg,False Negative,dent,
+000128.jpg,False Positive,dent,0.390141099691391
+000152.jpg,False Negative,dent,
+000152.jpg,False Negative,dent,
+000152.jpg,False Negative,lamp broken,
+000152.jpg,False Positive,dent,0.8420681357383728
+000191.jpg,False Negative,dent,
+000191.jpg,False Positive,glass shatter,0.6025856137275696
+000191.jpg,False Positive,dent,0.3523544371128082
+000191.jpg,False Positive,crack,0.3317509591579437
+000224.jpg,False Negative,scratch,
+000237.jpg,False Negative,dent,
+000237.jpg,False Negative,tire flat,
+000237.jpg,False Positive,lamp broken,0.32856857776641846
+000237.jpg,False Positive,dent,0.2920215129852295
+000237.jpg,False Positive,scratch,0.2536090910434723
+000267.jpg,False Positive,glass shatter,0.7990628480911255
+000288.jpg,False Positive,glass shatter,0.3541889488697052
+000288.jpg,False Positive,glass shatter,0.3265605866909027
+000288.jpg,False Positive,dent,0.2553240954875946
+000293.jpg,False Negative,lamp broken,
+000348.jpg,False Negative,dent,
+000348.jpg,False Negative,dent,
+000348.jpg,False Negative,dent,
+000348.jpg,False Negative,scratch,
+000348.jpg,False Positive,scratch,0.6549273729324341
+000348.jpg,False Positive,dent,0.327219694852829
+000348.jpg,False Positive,scratch,0.253152996301651
+000387.jpg,False Positive,lamp broken,0.31649354100227356
+000400.jpg,False Negative,scratch,
+000400.jpg,False Negative,crack,
+000400.jpg,False Positive,scratch,0.3422338664531708
+000404.jpg,False Negative,dent,
+000404.jpg,False Negative,lamp broken,
+000404.jpg,False Negative,lamp broken,
+000404.jpg,False Positive,lamp broken,0.8294637799263
+000404.jpg,False Positive,dent,0.46280035376548767
+000404.jpg,False Positive,scratch,0.33326256275177
+000404.jpg,False Positive,dent,0.32389771938323975
+000415.jpg,False Negative,scratch,
+000415.jpg,False Positive,dent,0.48275667428970337
+000415.jpg,False Positive,crack,0.2577058672904968
+000422.jpg,False Negative,dent,
+000422.jpg,False Negative,scratch,
+000422.jpg,False Positive,dent,0.6793326139450073
+000422.jpg,False Positive,scratch,0.37107187509536743
+000424.jpg,False Positive,scratch,0.4192183315753937
+000433.jpg,False Positive,dent,0.4951995015144348
+000468.jpg,False Negative,dent,
+000468.jpg,False Positive,lamp broken,0.6054613590240479
+000481.jpg,False Positive,scratch,0.2721835970878601
+000488.jpg,False Positive,scratch,0.4631032645702362
+000513.jpg,False Negative,dent,
+000513.jpg,False Negative,scratch,
+000513.jpg,False Negative,scratch,
+000513.jpg,False Negative,crack,
+000513.jpg,False Negative,crack,
+000513.jpg,False Negative,glass shatter,
+000513.jpg,False Negative,lamp broken,
+000513.jpg,False Positive,glass shatter,0.5714002251625061
+000513.jpg,False Positive,dent,0.5589449405670166
+000514.jpg,False Negative,crack,
+000514.jpg,False Positive,crack,0.4854069650173187
+000514.jpg,False Positive,dent,0.45029398798942566

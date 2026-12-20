@@ -1,0 +1,4 @@
+Split,Images,Label_files,Valid_boxes,Invalid_rows,Images_missing_label_file
+train,2816,2816,6211,0,0
+val,810,810,1744,0,0
+test,374,374,785,0,0

@@ -1,0 +1,2 @@
+seed,pretrained_source,M0_pretrained_tensors_loaded,M0_pretrained_tensors_skipped_shape_or_key,M1_pretrained_tensors_loaded,M1_pretrained_tensors_skipped_shape_or_key,M0_to_M1_shared_tensors_aligned,M0_to_M1_alignment_mismatches,M2_start,Ablation_start
+42,yolov8n.pt,319,36,319,36,355,0,untrained M1 common initialization + CBAM + 27 SVD-initialized DSConv conversions,untrained M0 common initialization + 27 SVD-initialized DSConv conversions

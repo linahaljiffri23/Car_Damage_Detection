@@ -1,0 +1,7 @@
+Class,False Negative,False Positive
+crack,9,3
+dent,15,18
+glass shatter,1,5
+lamp broken,8,4
+scratch,14,11
+tire flat,2,0

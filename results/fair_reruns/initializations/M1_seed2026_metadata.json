@@ -1,0 +1,29 @@
+{
+  "model": "M1",
+  "seed": 2026,
+  "epochs": 100,
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "SGD",
+  "lr0": 0.01,
+  "momentum": 0.937,
+  "weight_decay": 0.0005,
+  "patience": 101,
+  "pretrained_source": "yolov8n.pt",
+  "common_start": true,
+  "M2_started_from_trained_M1": false,
+  "dsconv_modules": [],
+  "initialization_audit": {
+    "seed": 2026,
+    "pretrained_source": "yolov8n.pt",
+    "M0_pretrained_tensors_loaded": 319,
+    "M0_pretrained_tensors_skipped_shape_or_key": 36,
+    "M1_pretrained_tensors_loaded": 319,
+    "M1_pretrained_tensors_skipped_shape_or_key": 36,
+    "M0_to_M1_shared_tensors_aligned": 355,
+    "M0_to_M1_alignment_mismatches": 0,
+    "M2_start": "untrained M1 common initialization + CBAM + 27 SVD-initialized DSConv conversions",
+    "Ablation_start": "untrained M0 common initialization + 27 SVD-initialized DSConv conversions"
+  },
+  "initial_state_file": "/content/drive/MyDrive/CarDamageProject/Fair_Reruns/Initializations/M1_seed2026_initial_state.pt"
+}

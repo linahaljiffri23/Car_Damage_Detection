@@ -1,0 +1,25 @@
+M0_Layer,M0_Type,M0_Parameters,M1_Layer,M1_Type,M1_Parameters,Parameter_Difference_M1_minus_M0
+0.0,Conv,464,0,Conv,464,0
+1.0,Conv,4672,1,Conv,4672,0
+2.0,C2f,7360,2,C2f,7360,0
+3.0,Conv,18560,3,Conv,18560,0
+4.0,C2f,49664,4,C2f,49664,0
+5.0,Conv,73984,5,Conv,73984,0
+6.0,C2f,197632,6,C2f,197632,0
+7.0,Conv,295424,7,Conv,295424,0
+8.0,C2f,460288,8,C2f,460288,0
+9.0,SPPF,164608,9,SPPF,164608,0
+10.0,Upsample,0,11,Upsample,0,0
+11.0,Concat,0,12,Concat,0,0
+12.0,C2f,148224,13,C2f,148224,0
+13.0,Upsample,0,14,Upsample,0,0
+14.0,Concat,0,15,Concat,0,0
+15.0,C2f,37248,16,C2f,37248,0
+16.0,Conv,36992,17,Conv,36992,0
+17.0,Concat,0,18,Concat,0,0
+18.0,C2f,123648,19,C2f,123648,0
+19.0,Conv,147712,20,Conv,147712,0
+20.0,Concat,0,21,Concat,0,0
+21.0,C2f,493056,22,C2f,493056,0
+22.0,Detect,752482,23,Detect,752482,0
+,Not present,0,10,CBAM,65890,65890

@@ -1,0 +1,13 @@
+PASS: 10 complete 100-epoch logs, matched configurations, initialization metadata, 60 class metrics and 10 timing records; mean/SD arithmetic verified.
+                     mAP50  mAP50_95  Parameters  Checkpoint_MiB
+Model                                                           
+ABLATION_DS_ONLY  0.644729  0.485144   1675101.0        3.422275
+M0                0.706968  0.547851   3012018.0        5.951741
+M1                0.711204  0.552990   3077908.0        6.080267
+M2                0.647596  0.491195   1740991.0        3.551187
+                  Forward_Median_ms  Forward_P95_ms
+Model                                              
+ABLATION_DS_ONLY           8.037648       10.104997
+M0                         7.758405        9.790174
+M1                         8.165264       11.192509
+M2                         8.463125       10.069262
