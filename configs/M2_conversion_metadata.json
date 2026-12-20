@@ -1,8 +1,0 @@
-{
-    "model": "M2",
-    "converted_layers": 27,
-    "parameters_before": 3077908,
-    "parameters_after": 1740991,
-    "parameter_reduction_percent": 43.44,
-    "forward_test": "PASSED"
-}
